@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Aigerim S.",
+    "specialty": "Strength & Conditioning",
+    "bio": "Certified personal trainer with focus on mobility and functional strength.",
+    "photo": "images/Cat.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Nurlan T.",
+    "specialty": "HIIT / Fat Burn",
+    "bio": "High-energy coach helping clients burn fat and build stamina.",
+    "photo": "images/Smoke.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Sara V.",
+    "specialty": "Yoga & Pilates",
+    "bio": "Certified yoga instructor focusing on flexibility and breathing techniques.",
+    "photo": "images/Soft.jpg"
+  }
+]

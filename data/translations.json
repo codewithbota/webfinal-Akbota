@@ -1,0 +1,46 @@
+{
+  "en": {
+    "nav.home": "Home",
+    "nav.programs": "Programs",
+    "nav.trainers": "Trainers",
+    "nav.about": "About",
+    "nav.contact": "Contact",
+    "home.title": "Become Your Best Self",
+    "home.subtitle": "Modern equipment · Certified trainers · Flexible plans",
+    "home.cta": "Join Now",
+    "home.contact": "Contact Us",
+    "stats.members": "Members",
+    "stats.trainers": "Trainers",
+    "stats.programs": "Programs"
+  },
+
+  "ru": {
+    "nav.home": "Главная",
+    "nav.programs": "Программы",
+    "nav.trainers": "Тренеры",
+    "nav.about": "О клубе",
+    "nav.contact": "Контакты",
+    "home.title": "Стань лучшей версией себя",
+    "home.subtitle": "Современное оборудование · Сертифицированные тренеры · Гибкие планы",
+    "home.cta": "Записаться",
+    "home.contact": "Связаться",
+    "stats.members": "Участников",
+    "stats.trainers": "Тренеров",
+    "stats.programs": "Программ"
+  },
+
+  "kz": {
+    "nav.home": "Басты бет",
+    "nav.programs": "Бағдарламалар",
+    "nav.trainers": "Жаттықтырушылар",
+    "nav.about": "Біз туралы",
+    "nav.contact": "Байланыс",
+    "home.title": "Өзіңнің ең жақсы нұсқаң бол",
+    "home.subtitle": "Заманауи жабдықтар · Сертификатталған жаттықтырушылар · Икемді жоспарлар",
+    "home.cta": "Қосылу",
+    "home.contact": "Хабарласу",
+    "stats.members": "Қатысушылар",
+    "stats.trainers": "Жаттықтырушылар",
+    "stats.programs": "Бағдарламалар"
+  }
+}
